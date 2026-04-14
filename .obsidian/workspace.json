@@ -13,28 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "10_Sprints/2026-04_7Day_Exploration/Day01.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
-            }
-          }
-        ]
-      },
-      {
-        "id": "b5c51d39085b6efd",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "bffa716b6c886e47",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "关系图谱"
+              "title": "Day01"
             }
           }
         ]
@@ -200,10 +184,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "ceabdb872ca3bc5f",
+  "active": "83c619ac4df3f93a",
   "lastOpenFiles": [
-    "50_Tech_Stack",
     "README.md",
+    "10_Sprints/2026-04_7Day_Exploration/Day01.md",
+    "Assets",
+    "50_Tech_Stack",
     "10_Sprints/2026-04_7Day_Exploration",
     "40_Roadmap",
     "30_Sandbox",
