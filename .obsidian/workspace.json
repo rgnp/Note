@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "10_Sprints/2026-04_7Day_Exploration/Day01.md",
+                "file": "10_Sprints/2026_04_Survey/WorldModel_Distillation_Review.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Day01"
+              "title": "WorldModel_Distillation_Review"
             }
           }
         ]
@@ -53,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "tag:#Generative",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -78,7 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200
   },
   "right": {
     "id": "06873d1f4c553efd",
@@ -94,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "README.md",
+                "file": "10_Sprints/2026_04_Survey/WorldModel_Distillation_Review.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "README 的反向链接列表"
+              "title": "WorldModel_Distillation_Review 的反向链接列表"
             }
           },
           {
@@ -164,8 +164,19 @@
               "icon": "lucide-list",
               "title": "README 的大纲"
             }
+          },
+          {
+            "id": "9c98cfa99bbcf8aa",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
@@ -186,16 +197,24 @@
   },
   "active": "83c619ac4df3f93a",
   "lastOpenFiles": [
-    "README.md",
+    "20_Library/Literature_Notes/2026_arxiv_Chen_WorldMAP.md",
+    "10_Sprints/2026_04_Survey/WorldModel_Distillation_Review.md",
+    "10_Sprints/2026_04_Survey",
+    "98_Daily/2026-04-15.md",
+    "97_Templates/Daily_Template.md",
+    "99_Assets/Pasted image 20260415092315.png",
+    "97_Templates",
     "10_Sprints/2026-04_7Day_Exploration/Day01.md",
-    "Assets",
+    "98_Daily",
+    "20_Library/Literature_Notes",
+    "50_Tech_Stack/Tools/Typora_PicGo_Workflow.md",
+    "README.md",
+    "50_Tech_Stack/Tools",
     "50_Tech_Stack",
-    "10_Sprints/2026-04_7Day_Exploration",
+    "99_Assets",
     "40_Roadmap",
     "30_Sandbox",
     "20_Library",
-    "10_Sprints",
-    "欢迎.md",
-    "10"
+    "欢迎.md"
   ]
 }

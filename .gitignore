@@ -1,5 +1,5 @@
 .obsidian/workspace.json
-# .gitignore
+.gitignore
 *.pdf
 *.pth
 *.pt
